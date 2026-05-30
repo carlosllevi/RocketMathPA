@@ -1,0 +1,90 @@
+[gd_scene load_steps=4 format=3 uid="uid://cth0dpyum37df"]
+
+[ext_resource type="Texture2D" uid="uid://bha82pojghrt7" path="res://Assets/background/background.jpg" id="1_11qil"]
+[ext_resource type="Script" uid="uid://b0f1c4xk486tt" path="res://Cenas/tutorial_2.gd" id="1_dfaby"]
+[ext_resource type="FontFile" uid="uid://1sehkaj1cv7x" path="res://Assets/fontes/Pixel Digivolve.otf" id="2_dfaby"]
+
+[node name="Tutorial2" type="CanvasLayer"]
+script = ExtResource("1_dfaby")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(577, 327)
+scale = Vector2(1.4625, 1.4625)
+texture = ExtResource("1_11qil")
+
+[node name="Label" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -187.0
+offset_top = 25.0
+offset_right = 333.0
+offset_bottom = 200.0
+grow_horizontal = 2
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("2_dfaby")
+theme_override_font_sizes/font_size = 72
+text = "Tutorial
+"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 7.0
+offset_top = 114.999985
+offset_right = 251.10255
+offset_bottom = 153.99998
+theme_override_fonts/font = ExtResource("2_dfaby")
+theme_override_font_sizes/font_size = 32
+text = "3. O Combate Espacial:"
+
+[node name="Label3" type="Label" parent="."]
+offset_top = 178.0
+offset_right = 4285.0
+offset_bottom = 343.0
+theme_override_fonts/font = ExtResource("2_dfaby")
+theme_override_font_sizes/font_size = 29
+text = "Ao encostar em um asteroide, os motores do foguete param e o painel 
+de navegação é aberto. Para explodir o asteroide, você deve resolver
+ um desafio sobre Progressão Aritmética (P.A.). Clique na resposta
+ correta entre as 3 opções disponíveis. O nível do desafio depende da
+ dificuldade que você escolheu no menu inicial:
+
+Nível Fácil (Descubra a Razão):
+ O painel mostrará o início de uma sequência (por exemplo: 2, 4, 6...). 
+Sua missão é descobrir de quanto em quanto os números estão 
+crescendo.
+"
+
+[node name="ButJogar" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -163.0
+offset_top = 251.0
+offset_right = 157.0
+offset_bottom = 298.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_dfaby")
+theme_override_font_sizes/font_size = 32
+text = "Avançar"
+
+[node name="ButJogar2" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 257.0
+offset_top = -321.0
+offset_right = 577.0
+offset_bottom = -274.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_dfaby")
+theme_override_font_sizes/font_size = 32
+text = "Pular Tutorial"
+
+[connection signal="pressed" from="ButJogar" to="." method="_on_but_jogar_pressed"]
+[connection signal="pressed" from="ButJogar2" to="." method="_on_but_jogar_2_pressed"]

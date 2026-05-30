@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bayteoe4ycncc"]
+
+[ext_resource type="Texture2D" uid="uid://dv32o88xw1lml" path="res://Assets/Captura_de_tela_2026-05-30_161049-removebg-preview.png" id="1_7uwt5"]
+
+[node name="TouchScreenButton" type="TouchScreenButton" unique_id=1671194062]
+texture_normal = ExtResource("1_7uwt5")
+action = "ui_right"

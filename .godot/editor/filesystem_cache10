@@ -1,0 +1,65 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1780168052
+export_presets.cfg::TextFile::-1::1778097553::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::5855006991465133464::1778065065::1778065134::1::::<><><>0<>0<>6865e8e568047a8421e61b19c2bc0c04<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://Assets/::1780168327
+Captura_de_tela_2026-05-30_161049-removebg-preview.png::CompressedTexture2D::8692696489835569695::1780168327::1780168327::1::::<><><>0<>0<>bad3ae7a8a0a17c50934a96f44db9276<>res://.godot/imported/Captura_de_tela_2026-05-30_161049-removebg-preview.png-4718f3797f8a3a281517e6da54345d14.ctex::
+::res://Assets/audio/::1780168323
+Captura_de_tela_2026-05-30_161049-removebg-preview.png::CompressedTexture2D::1489191647235481831::1780168322::1780168323::1::::<><><>0<>0<>2aab6a2082af82c8421213002d5aa6f8<>res://.godot/imported/Captura_de_tela_2026-05-30_161049-removebg-preview.png-8a9ca7e951f4e33c75002e31bf79e34d.ctex::
+gameOverLoop.wav::AudioStreamWAV::2978966117918008598::1778065066::1778065135::1::::<><><>0<>0<>1db80f01067cd5e255dc771d295743c1<>res://.godot/imported/gameOverLoop.wav-8978c772ba05b8d687fdd5442139915e.sample::
+musicaAbertura.mp3::AudioStreamMP3::8980313470067328336::1778065066::1778065134::1::::<><><>0<>0<>72fd8b1b212f97ec134e112d3f4c3872<>res://.godot/imported/musicaAbertura.mp3-5de3da0e2dcbd997ec130505337be6e8.mp3str::
+perdeVida.wav::AudioStreamWAV::5037826213166448641::1778065066::1778065135::1::::<><><>0<>0<>50ef314fdac3a9083a1c68e55f37d727<>res://.godot/imported/perdeVida.wav-f0366fb303f21fa172dcfbb7b872a25d.sample::
+sombotaoiniciar.wav::AudioStreamWAV::174316931938055011::1778065066::1778065135::1::::<><><>0<>0<>6808aea6a68839aa4ef17fb487cf4d41<>res://.godot/imported/sombotaoiniciar.wav-9bbf8161deef4ab16f7b8fbba9f01337.sample::
+tiro.wav::AudioStreamWAV::7977402891964645935::1778065066::1778065135::1::::<><><>0<>0<>a9e43fbfe9123c03e5205b33adb4ba54<>res://.godot/imported/tiro.wav-300640b25cc92db31df61c7ddf248266.sample::
+vitoriaCena.wav::AudioStreamWAV::1663608335161207478::1778065067::1778065135::1::::<><><>0<>0<>957cb26e489da7254f40569700eb313d<>res://.godot/imported/vitoriaCena.wav-93c54d72f15e4d8a8cfb77ea2957f94c.sample::
+::res://Assets/background/::1778065135
+background.jpg::CompressedTexture2D::2879795276250799522::1778065067::1778065135::1::::<><><>0<>0<>0a3dbfaaf8934da1462a576086f7a4e6<>res://.godot/imported/background.jpg-a660d3b66d673ae84b558c5f2ed752dd.ctex::
+fases.jpg::CompressedTexture2D::1228159550463065558::1778065067::1778065135::1::::<><><>0<>0<>5a268e453cf5f6d5f0751b9cd8a8b67a<>res://.godot/imported/fases.jpg-135e00f4de1b913a1ab309da08293936.ctex::
+::res://Assets/fontes/::1778065134
+Pixel Digivolve.otf::FontFile::1862324628367587067::1778065067::1778065134::1::::<><><>0<>0<>5b0f137566bfb0a31e432b840a9e9c75<>res://.godot/imported/Pixel Digivolve.otf-a9ae58ebbdc29d0464858b93277fdfd2.fontdata::
+::res://Assets/hud/::1778065135
+Heart.png::CompressedTexture2D::6645659484383211651::1778065067::1778065135::1::::<><><>0<>0<>84676e1f8d58f87d571dc311e55311dd<>res://.godot/imported/Heart.png-923a5c866e694614bc9ce8e22900aca6.ctex::
+::res://Assets/personagens/::1778065135
+1.png::CompressedTexture2D::4528745564900707614::1778065067::1778065135::1::::<><><>0<>0<>952265de46095c51fd1deb9a9edae867<>res://.godot/imported/1.png-fae04b3d5f9ed3c2867c42309063bdc3.ctex::
+2.png::CompressedTexture2D::2904528878584318657::1778065067::1778065135::1::::<><><>0<>0<>bf77ea0607e13822fdaf91a7817473e6<>res://.godot/imported/2.png-6dd6129648f0e81952efc158c48e03c0.ctex::
+::res://Assets/planetas/::1778065134
+Asteroide.png::CompressedTexture2D::2325202192477250005::1778065067::1778065134::1::::<><><>0<>0<>abe9e3f8f3e405a30de5ea3bf2d2c815<>res://.godot/imported/Asteroide.png-65ef175161e2773a24e741fae0922c8d.ctex::
+Gemini_Generated_Image_b5nkz5b5nkz5b5nk__1_-removebg-preview.png::CompressedTexture2D::2983911470127023124::1778065067::1778065134::1::::<><><>0<>0<>b88a2edcccb9e35694be842dff498cb8<>res://.godot/imported/Gemini_Generated_Image_b5nkz5b5nkz5b5nk__1_-removebg-preview.png-2572007c00ff51c8acc94109423f624f.ctex::
+Saturno.png::CompressedTexture2D::114941530318281712::1778065068::1778065134::1::::<><><>0<>0<>1f64ac601d7bd610291512ff3659f9bc<>res://.godot/imported/Saturno.png-2bea237fc77a455275b7e078a19fea1f.ctex::
+Terra1.png::CompressedTexture2D::185451825615146196::1778065068::1778065134::1::::<><><>0<>0<>1a8d24544830b16de50d95cec290c677<>res://.godot/imported/Terra1.png-3d0b6f364327ab3468dee9c49e41b4d6.ctex::
+Terra2.png::CompressedTexture2D::3151874925263924470::1778065068::1778065134::1::::<><><>0<>0<>cf35b967b881c1b06ee4487a4ee0417a<>res://.godot/imported/Terra2.png-1d922e04b200269e6248b2ea9e4e46b5.ctex::
+Terra3.png::CompressedTexture2D::3099262534865062632::1778065068::1778065134::1::::<><><>0<>0<>dff57ceb34138aa6bdd250e8f9781ca4<>res://.godot/imported/Terra3.png-f3850ef0e0f5f043e8e8d77d1d364519.ctex::
+transparente.png::CompressedTexture2D::8455523027989951763::1778065068::1778065134::1::::<><><>0<>0<>8d022c167d27e0ca372c0a5f16fc5da4<>res://.godot/imported/transparente.png-dbadd8aca2453f319c2649056611e546.ctex::
+::res://Cenas/::1778065084
+asteroide.gd::GDScript::8153055890323268062::1778065068::0::1::::<>Area2D<><>0<>0<><>::
+asteroide.tscn::PackedScene::4061457863076137685::1778065068::0::1::::<><><>0<>0<><>::uid://8el0f5o5u36h::::res://Assets/planetas/Asteroide.png<>uid://dofnv0crnc1dq::::res://Cenas/asteroide.gd<>uid://birot6mq4mupw::::res://Assets/planetas/Gemini_Generated_Image_b5nkz5b5nkz5b5nk__1_-removebg-preview.png<>uid://dsp6h1u3faht8::::res://Assets/planetas/transparente.png
+buttutorial.gd::GDScript::4452460119971605209::1778065068::0::1::::<>Button<><>0<>0<><>::
+dificil.gd::GDScript::5439327649430923678::1778065068::0::1::::<>Node<><>0<>0<><>::
+dificil.tscn::PackedScene::995781920934891898::1778065068::0::1::::<><><>0<>0<><>::uid://cjq36xbfo58de::::res://Cenas/dificil.gd<>uid://rq6uxi8celcg::::res://Assets/background/fases.jpg<>uid://dva2r5omf2ay8::::res://Cenas/foguete.tscn<>uid://bx4nu87404von::::res://Cenas/asteroide.tscn<>uid://d07epleya4dvs::::res://Assets/audio/musicaAbertura.mp3<>uid://dlwkwpdi15w5l::::res://Assets/audio/tiro.wav<>uid://djac1rcpnid5m::::res://Cenas/linhaChegada.tscn
+facil.gd::GDScript::3933722513371487337::1778065068::0::1::::<>Node<><>0<>0<><>::
+facil.tscn::PackedScene::2835860234311163833::1778065068::0::1::::<><><>0<>0<><>::uid://bwbr3nlvw8fpp::::res://Cenas/facil.gd<>uid://rq6uxi8celcg::::res://Assets/background/fases.jpg<>uid://dva2r5omf2ay8::::res://Cenas/foguete.tscn<>uid://bx4nu87404von::::res://Cenas/asteroide.tscn<>uid://djac1rcpnid5m::::res://Cenas/linhaChegada.tscn<>uid://d07epleya4dvs::::res://Assets/audio/musicaAbertura.mp3<>uid://dlwkwpdi15w5l::::res://Assets/audio/tiro.wav
+foguete.gd::GDScript::7314124279193899729::1778065068::0::1::::<>CharacterBody2D<><>0<>0<><>::
+foguete.tscn::PackedScene::8634899082659795961::1778065069::0::1::::<><><>0<>0<><>::uid://b5r01peqw23la::::res://Assets/personagens/1.png<>uid://dchas8mkfo2c8::::res://Cenas/foguete.gd<>uid://bhm8fwhhab42p::::res://Assets/personagens/2.png
+hud.gd::GDScript::6456743019262305362::1778065069::0::1::::<>CanvasLayer<><>0<>0<><>::
+hud.tscn::PackedScene::8020570531687673616::1778065069::0::1::::<><><>0<>0<><>::uid://cx8xu4866a5cg::::res://Cenas/hud.gd<>uid://c1xhbnehpq17l::::res://Assets/hud/Heart.png<>uid://cd1mi5rw00hth::::res://Assets/audio/perdeVida.wav
+linhaChegada.tscn::PackedScene::7791130405134438788::1778065069::0::1::::<><><>0<>0<><>::uid://dybap612eqjcf::::res://Cenas/linha_chegada.gd
+linha_chegada.gd::GDScript::8845887132676224013::1778065069::0::1::::<>Area2D<><>0<>0<><>::
+medio.gd::GDScript::7610590999392644046::1778065069::0::1::::<>Node<><>0<>0<><>::
+medio.tscn::PackedScene::936028430403242101::1778065069::0::1::::<><><>0<>0<><>::uid://dgovk7bsxo287::::res://Cenas/medio.gd<>uid://rq6uxi8celcg::::res://Assets/background/fases.jpg<>uid://dva2r5omf2ay8::::res://Cenas/foguete.tscn<>uid://bx4nu87404von::::res://Cenas/asteroide.tscn<>uid://d07epleya4dvs::::res://Assets/audio/musicaAbertura.mp3<>uid://dlwkwpdi15w5l::::res://Assets/audio/tiro.wav<>uid://djac1rcpnid5m::::res://Cenas/linhaChegada.tscn
+msg_derrota.gd::GDScript::2776715991120311121::1778065069::0::1::::<>Label<><>0<>0<><>::
+operacoes.gd::GDScript::2901245694504358583::1778065069::0::1::::<>Node<><>0<>0<><>::
+operacoes.tscn::PackedScene::3371832828988367974::1778065069::0::1::::<><><>0<>0<><>::uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://bhlndff6kbse6::::res://Cenas/operacoes.gd<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf<>uid://dmjhvikuanjs7::::res://Cenas/hud.tscn
+Progresso.gd::GDScript::6140277997915117798::1778065068::0::1::::<>Node<><>0<>0<><>::
+tela_de_derrota.tscn::PackedScene::5475087202157966373::1778065069::0::1::::<><><>0<>0<><>::uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf<>uid://bftcdvlmkwixt::::res://Cenas/msg_derrota.gd<>uid://bipbewca3qgq5::::res://Assets/audio/gameOverLoop.wav
+tela_de_vitoria.gd::GDScript::5094479671746395481::1778065069::0::1::::<>CanvasLayer<><>0<>0<><>::
+tela_de_vitoria.tscn::PackedScene::5546631185768277791::1778065069::0::1::::<><><>0<>0<><>::uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://cet2lojpxwflp::::res://Cenas/tela_de_vitoria.gd<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf<>uid://xx4neqe483sk::::res://Assets/audio/vitoriaCena.wav
+tela_inicial.gd::GDScript::6151540149427259302::1778065069::0::1::::<>CanvasLayer<><>0<>0<><>::
+tela_inicial.tscn::PackedScene::7224882866578916608::1778065069::0::1::::<><><>0<>0<><>::uid://ctv375pageuaw::::res://Cenas/tela_inicial.gd<>uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf<>uid://b4o2mrav18618::::res://Cenas/buttutorial.gd<>uid://b5r01peqw23la::::res://Assets/personagens/1.png<>uid://bhm8fwhhab42p::::res://Assets/personagens/2.png<>uid://d07epleya4dvs::::res://Assets/audio/musicaAbertura.mp3<>uid://cqo8en4epswx::::res://Assets/audio/sombotaoiniciar.wav
+tutorial.gd::GDScript::3092112556554661219::1778065069::0::1::::<>CanvasLayer<><>0<>0<><>::
+tutorial.tscn::PackedScene::8618924649789535878::1778065069::0::1::::<><><>0<>0<><>::uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://bkb3v3g4ncdn4::::res://Cenas/tutorial.gd<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf
+tutorial_2.gd::GDScript::4153047436016044653::1778065069::0::1::::<>CanvasLayer<><>0<>0<><>::
+tutorial_2.tscn::PackedScene::6122404148839552395::1778065069::0::1::::<><><>0<>0<><>::uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://b0f1c4xk486tt::::res://Cenas/tutorial_2.gd<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf
+tutorial_3.gd::GDScript::5973761104284555975::1778065070::0::1::::<>CanvasLayer<><>0<>0<><>::
+tutorial_3.tscn::PackedScene::5498650842554000934::1778065070::0::1::::<><><>0<>0<><>::uid://crdy8clp7nltn::::res://Cenas/tutorial_3.gd<>uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf
+tutorial_4.gd::GDScript::3999045822282392655::1778065070::0::1::::<>CanvasLayer<><>0<>0<><>::
+tutorial_4.tscn::PackedScene::6664744629131052995::1778065070::0::1::::<><><>0<>0<><>::uid://bw8fx2xrixiax::::res://Cenas/tutorial_4.gd<>uid://bha82pojghrt7::::res://Assets/background/background.jpg<>uid://1sehkaj1cv7x::::res://Assets/fontes/Pixel Digivolve.otf

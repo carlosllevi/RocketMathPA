@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cdjruy3xvec8c"]
+
+[ext_resource type="Texture2D" uid="uid://dv32o88xw1lml" path="res://Assets/Captura_de_tela_2026-05-30_161049-removebg-preview.png" id="1_p6i8r"]
+
+[node name="Button" type="Button" unique_id=1630374428]
+offset_left = 440.0
+offset_top = 306.0
+offset_right = 881.0
+offset_bottom = 609.0
+rotation = 3.1462302
+icon = ExtResource("1_p6i8r")

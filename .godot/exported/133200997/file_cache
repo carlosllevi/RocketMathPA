@@ -1,0 +1,15 @@
+res://Cenas/asteroide.tscn::b8188bb6907b7376ddd32e042bef71f6::1778065068::res://.godot/exported/133200997/export-cefac2eb27dc79840f7e2679469b6bae-asteroide.scn
+res://Cenas/dificil.tscn::792b8553082c26bb50b9e90655bc7ed8::1778065068::res://.godot/exported/133200997/export-41e86d14002015634686e6ddcd1ef723-dificil.scn
+res://Cenas/facil.tscn::16cbd7a56ca4771721f94fc4741227d2::1778065068::res://.godot/exported/133200997/export-b854b86294b4c7e1f6e80c3b8d9c04e8-facil.scn
+res://Cenas/foguete.tscn::6765bfe8d709955c5f752d80a0b75694::1778065069::res://.godot/exported/133200997/export-adcc99a590b7b7e85bdf06a6f38d0534-foguete.scn
+res://Cenas/hud.tscn::af9afe6295c4f9a6e0cbe55a8f78d41b::1778065069::res://.godot/exported/133200997/export-630531419fe1dfd43fc7f13fc1d612c9-hud.scn
+res://Cenas/linhaChegada.tscn::5ec467181f80c9ae0b3cbbcf55238f0f::1778065069::res://.godot/exported/133200997/export-409c4880634177cc16f6dc1c5a0a54d6-linhaChegada.scn
+res://Cenas/medio.tscn::81d2a4d29a23d0a2edefc2e1e25f71d7::1778065069::res://.godot/exported/133200997/export-22247cb892254581b2f43d7c4983a4b7-medio.scn
+res://Cenas/operacoes.tscn::4870d0b1ca6b25343ee6fdb88532f692::1778065069::res://.godot/exported/133200997/export-640e954b6f32beb306a7b17c88625d2a-operacoes.scn
+res://Cenas/tela_de_derrota.tscn::c4e6ed57205a3d12abcd4901905d7ab7::1778065069::res://.godot/exported/133200997/export-b2d4aebee45dab6f5727127125520829-tela_de_derrota.scn
+res://Cenas/tela_de_vitoria.tscn::b6ec8fce1ccf261e7fd494058629e7a8::1778065069::res://.godot/exported/133200997/export-e2e2d8f82cbc3cd7d89fd8b0f6e2840d-tela_de_vitoria.scn
+res://Cenas/tela_inicial.tscn::2c36c1a873353baf8fd070a333cd6f92::1778065069::res://.godot/exported/133200997/export-cc57b50a2948c1c589a22af41f7d1254-tela_inicial.scn
+res://Cenas/tutorial.tscn::a4f6ad0fc168ba4cd99f787cf57c796d::1778065069::res://.godot/exported/133200997/export-07249548c672c4063f0d350cbbe2c5b4-tutorial.scn
+res://Cenas/tutorial_2.tscn::95d1ce7ff55fc6c4f51fe2df8a9f11d3::1778065069::res://.godot/exported/133200997/export-7e75dfcb81c75117c645011e5c90de32-tutorial_2.scn
+res://Cenas/tutorial_3.tscn::542c6500e95b262190a48a686b4987fc::1778065070::res://.godot/exported/133200997/export-b6c376502b051e481ada40b0ff526532-tutorial_3.scn
+res://Cenas/tutorial_4.tscn::cef99e5e84d384d523c3d0a560cac954::1778065070::res://.godot/exported/133200997/export-6c5a8baee013b21035e8771f12be1bd4-tutorial_4.scn
