@@ -18,6 +18,8 @@ var dificuldade_atual: String = "facil"
 func iniciar_novo_jogo(dificuldade: String = "facil"):
 	vidas_restantes = MAX_VIDAS
 	dificuldade_atual = dificuldade
+	posicao_foguete = Vector2.ZERO 
+	asteroides_atingidos.clear()
 	emit_signal("vidas_mudaram", vidas_restantes)
 
 func perder_vida():
